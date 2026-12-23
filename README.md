@@ -1,4 +1,4 @@
-# Hi, I'm Bhavyasree Veerabathina
+# Hi, I'm Bhavya Sree Veerabathina
 
 I build **security-focused systems prototypes** and **full-stack applied AI tools**, with an emphasis on explicit threat models, reproducible evaluation, and human-in-the-loop design.
 
